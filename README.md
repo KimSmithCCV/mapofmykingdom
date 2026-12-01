@@ -61,7 +61,6 @@ Search the code for `TODO` and `[` to find each one.
 
 - Email: the site's contact, host, show and film update links all go to Allie@PeoplesCompany.com for now. When the info@mapofmykingdom.com inbox is set up, search index.html for Allie@PeoplesCompany.com and replace it
 - Add Map of My Kingdom to the holding company
-- GA4 / Google Tag Manager snippet (head)
 
 ## Launch checklist
 
