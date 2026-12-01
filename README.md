@@ -59,7 +59,7 @@ Headings: Barlow Condensed ExtraBold Italic. Body: Figtree 400, 500, 600.
 
 Search the code for `TODO` and `[` to find each one.
 
-- Set up the info@mapofmykingdom.com email inbox. The site's contact, host and film update links all send there, so it has to work before launch
+- Email: the site's contact, host, show and film update links all go to Allie@PeoplesCompany.com for now. When the info@mapofmykingdom.com inbox is set up, search index.html for Allie@PeoplesCompany.com and replace it
 - Add Map of My Kingdom to the holding company
 - GA4 / Google Tag Manager snippet (head)
 
