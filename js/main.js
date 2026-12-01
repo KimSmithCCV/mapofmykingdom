@@ -5,6 +5,9 @@
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var saveData = navigator.connection && navigator.connection.saveData;
 
+  // Footer copyright year stays current.
+  document.querySelectorAll(".js-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
   // ---- Captions (used by the video player) ----
   // Caption files (assets/captions/*.vtt) are WebVTT with a timestamp before each word
   // (<00:00:01.230>word) and a speaker tag (<v Mary Swander>) where a new person starts talking.
